@@ -69,7 +69,6 @@
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
-      "src/main/java/ch/pinstudio/terramod/init/TerramodModModels.java",
       "src/main/resources/pack.mcmeta"
     ]
   },
