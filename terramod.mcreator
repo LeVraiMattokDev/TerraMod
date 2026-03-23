@@ -64,8 +64,8 @@
   "metadata": {
     "files": [
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
-      "src/main/java/ch/pinstudio/terramod/init/TerramodModEntityRenderers.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModEntities.java",
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModEntityRenderers.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",

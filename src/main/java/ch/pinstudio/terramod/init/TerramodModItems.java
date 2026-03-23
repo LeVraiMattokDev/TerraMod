@@ -6,6 +6,7 @@ package ch.pinstudio.terramod.init;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredItem;
 
+import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.item.Item;
 
 import java.util.function.Function;
@@ -18,9 +19,11 @@ public class TerramodModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(TerramodMod.MODID);
 	public static final DeferredItem<Item> TESTPICK;
 	public static final DeferredItem<Item> SUPERITEM;
+	public static final DeferredItem<Item> PATRICK_SPAWN_EGG;
 	static {
 		TESTPICK = register("testpick", TestcdItem::new);
 		SUPERITEM = register("superitem", SuperitemItem::new);
+		PATRICK_SPAWN_EGG = register("patrick_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.PATRICK.get(), properties));
 	}
 
 	// Start of user code block custom items
