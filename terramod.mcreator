@@ -279,6 +279,71 @@
         ]
       },
       "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraGemmeOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/worldgen/placed_feature/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/items/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/worldgen/configured_feature/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/models/item/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/blockstates/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/models/block/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/neoforge/biome_modifier/terra_gemme_ore_biome_modifier.json",
+          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_ore.json",
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeOreBlock.java"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "TerraGemmeBloc",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/blockstates/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/models/item/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/models/block/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/items/terra_gemme_bloc.json",
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeBlocBlock.java",
+          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeBloc",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "UnCraftTerraGemmeBloc",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "un_craft_terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/un_craft_terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
     }
   ],
   "variable_elements": [],
@@ -333,11 +398,14 @@
       "item.terramod.terra_shovel": "Terra Shovel",
       "item.terramod.terra_hoe": "Terra Hoe",
       "item.terramod.terra_gemme": "Terra Gemme",
-      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinee"
+      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinee",
+      "item.terramod.terra_gemme_ore": "Terra Gemme Ore",
+      "item.terramod.terra_gemme_bloc": "Terra Gemme Bloc"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModBlocks.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModEntities.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModEntityRenderers.java",
