@@ -11,13 +11,16 @@ import net.minecraft.world.item.Item;
 import java.util.function.Function;
 
 import ch.pinstudio.terramod.item.TestcdItem;
+import ch.pinstudio.terramod.item.SuperitemItem;
 import ch.pinstudio.terramod.TerramodMod;
 
 public class TerramodModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(TerramodMod.MODID);
 	public static final DeferredItem<Item> TESTPICK;
+	public static final DeferredItem<Item> SUPERITEM;
 	static {
 		TESTPICK = register("testpick", TestcdItem::new);
+		SUPERITEM = register("superitem", SuperitemItem::new);
 	}
 
 	// Start of user code block custom items

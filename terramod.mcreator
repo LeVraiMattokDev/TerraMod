@@ -13,6 +13,20 @@
           "src/main/resources/assets/terramod/models/item/testpick.json"
         ]
       }
+    },
+    {
+      "name": "Superitem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "superitem",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/superitem.json",
+          "src/main/resources/assets/terramod/items/superitem.json",
+          "src/main/java/ch/pinstudio/terramod/item/SuperitemItem.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -25,15 +39,16 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item.terramod.testpick": "TestPick"
+      "item.terramod.testpick": "TestPick",
+      "item.terramod.superitem": "Superitem"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
+      "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
       "src/main/resources/pack.mcmeta"
     ]
   },
