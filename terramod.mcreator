@@ -12,7 +12,8 @@
           "src/main/resources/assets/terramod/items/testpick.json",
           "src/main/resources/assets/terramod/models/item/testpick.json"
         ]
-      }
+      },
+      "path": "~/Test"
     },
     {
       "name": "Superitem",
@@ -26,7 +27,8 @@
           "src/main/resources/assets/terramod/items/superitem.json",
           "src/main/java/ch/pinstudio/terramod/item/SuperitemItem.java"
         ]
-      }
+      },
+      "path": "~/Test"
     },
     {
       "name": "Patrick",
@@ -42,7 +44,8 @@
           "src/main/java/ch/pinstudio/terramod/entity/PatrickEntity.java",
           "src/main/resources/assets/terramod/models/item/patrick_spawn_egg.json"
         ]
-      }
+      },
+      "path": "~/Test"
     },
     {
       "name": "CraftTerraGemmeRafinee",
