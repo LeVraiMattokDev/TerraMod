@@ -33,6 +33,9 @@ import java.lang.invoke.MethodType;
 import java.lang.invoke.MethodHandles;
 import java.lang.invoke.MethodHandle;
 
+import ch.pinstudio.terramod.init.TerramodModTabs;
+import ch.pinstudio.terramod.init.TerramodModItems;
+
 @Mod("terramod")
 public class TerramodMod {
 	public static final Logger LOGGER = LogManager.getLogger(TerramodMod.class);
@@ -43,6 +46,8 @@ public class TerramodMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		TerramodModItems.REGISTRY.register(modEventBus);
+		TerramodModTabs.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}
