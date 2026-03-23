@@ -1,0 +1,22 @@
+// Save this class in your mod and generate all required imports
+
+/**
+ * Made with Blockbench 5.0.7 Exported for Minecraft version 1.19 or later with
+ * Mojang mappings
+ * 
+ * @author Author
+ */
+public class Matt0kAnimation {
+	public static final AnimationDefinition animation = AnimationDefinition.Builder.withLength(0.3333F).looping()
+			.addAnimation("pattes",
+					new AnimationChannel(AnimationChannel.Targets.ROTATION,
+							new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F),
+									AnimationChannel.Interpolations.LINEAR),
+							new Keyframe(0.0833F, KeyframeAnimations.degreeVec(20.0F, 0.0F, 0.0F),
+									AnimationChannel.Interpolations.LINEAR),
+							new Keyframe(0.1667F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F),
+									AnimationChannel.Interpolations.LINEAR),
+							new Keyframe(0.25F, KeyframeAnimations.degreeVec(-22.5F, 0.0F, 0.0F),
+									AnimationChannel.Interpolations.LINEAR)))
+			.build();
+}

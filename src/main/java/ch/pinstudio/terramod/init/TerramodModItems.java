@@ -20,10 +20,12 @@ public class TerramodModItems {
 	public static final DeferredItem<Item> TESTPICK;
 	public static final DeferredItem<Item> SUPERITEM;
 	public static final DeferredItem<Item> PATRICK_SPAWN_EGG;
+	public static final DeferredItem<Item> CANARD_SPAWN_EGG;
 	static {
 		TESTPICK = register("testpick", TestcdItem::new);
 		SUPERITEM = register("superitem", SuperitemItem::new);
 		PATRICK_SPAWN_EGG = register("patrick_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.PATRICK.get(), properties));
+		CANARD_SPAWN_EGG = register("canard_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.CANARD.get(), properties));
 	}
 
 	// Start of user code block custom items

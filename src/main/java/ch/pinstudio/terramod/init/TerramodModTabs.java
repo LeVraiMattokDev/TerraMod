@@ -24,6 +24,7 @@ public class TerramodModTabs {
 			tabData.accept(TerramodModItems.TESTPICK.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
 			tabData.accept(TerramodModItems.PATRICK_SPAWN_EGG.get());
+			tabData.accept(TerramodModItems.CANARD_SPAWN_EGG.get());
 		}
 	}
 }

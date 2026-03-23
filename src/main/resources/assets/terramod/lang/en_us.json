@@ -2,5 +2,7 @@
   "item.terramod.testpick": "TestPick",
   "item.terramod.superitem": "Superitem",
   "item.terramod.patrick_spawn_egg": "Patrick Spawn Egg",
-  "entity.terramod.patrick": "Patrick"
+  "entity.terramod.patrick": "Patrick",
+  "entity.terramod.canard": "Canard",
+  "item.terramod.canard_spawn_egg": "Canard Spawn Egg"
 }
