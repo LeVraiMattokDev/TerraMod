@@ -5,12 +5,12 @@
       "type": "tool",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "testcd",
+      "registry_name": "testpick",
       "metadata": {
         "files": [
           "src/main/java/ch/pinstudio/terramod/item/TestcdItem.java",
-          "src/main/resources/assets/terramod/items/testcd.json",
-          "src/main/resources/assets/terramod/models/item/testcd.json"
+          "src/main/resources/assets/terramod/items/testpick.json",
+          "src/main/resources/assets/terramod/models/item/testpick.json"
         ]
       }
     }
@@ -25,7 +25,7 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item.terramod.testcd": "Testcd"
+      "item.terramod.testpick": "TestPick"
     }
   },
   "metadata": {

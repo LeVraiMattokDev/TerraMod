@@ -15,9 +15,9 @@ import ch.pinstudio.terramod.TerramodMod;
 
 public class TerramodModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(TerramodMod.MODID);
-	public static final DeferredItem<Item> TESTCD;
+	public static final DeferredItem<Item> TESTPICK;
 	static {
-		TESTCD = register("testcd", TestcdItem::new);
+		TESTPICK = register("testpick", TestcdItem::new);
 	}
 
 	// Start of user code block custom items

@@ -21,7 +21,7 @@ public class TerramodModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-			tabData.accept(TerramodModItems.TESTCD.get());
+			tabData.accept(TerramodModItems.TESTPICK.get());
 		}
 	}
 }
