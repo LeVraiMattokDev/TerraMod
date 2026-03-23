@@ -13,6 +13,23 @@
           "src/main/resources/assets/terramod/models/item/testcd.json"
         ]
       }
+    },
+    {
+      "name": "Plant",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/blockstates/plant.json",
+          "src/main/java/ch/pinstudio/terramod/block/PlantBlock.java",
+          "src/main/resources/assets/terramod/items/plant.json",
+          "src/main/resources/assets/terramod/models/block/plant.json",
+          "src/main/resources/data/terramod/loot_table/blocks/plant.json",
+          "src/main/resources/assets/terramod/models/item/plant.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -25,11 +42,13 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item.terramod.testcd": "Testcd"
+      "item.terramod.testcd": "Testcd",
+      "item.terramod.plant": "Plant"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModBlocks.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
