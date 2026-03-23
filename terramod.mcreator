@@ -27,6 +27,22 @@
           "src/main/java/ch/pinstudio/terramod/item/SuperitemItem.java"
         ]
       }
+    },
+    {
+      "name": "Patrick",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "patrick",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/client/renderer/PatrickRenderer.java",
+          "src/main/resources/data/terramod/neoforge/biome_modifier/patrick_biome_modifier.json",
+          "src/main/resources/assets/terramod/items/patrick_spawn_egg.json",
+          "src/main/java/ch/pinstudio/terramod/entity/PatrickEntity.java",
+          "src/main/resources/assets/terramod/models/item/patrick_spawn_egg.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -40,12 +56,16 @@
   "language_map": {
     "en_us": {
       "item.terramod.testpick": "TestPick",
-      "item.terramod.superitem": "Superitem"
+      "item.terramod.superitem": "Superitem",
+      "item.terramod.patrick_spawn_egg": "Patrick Spawn Egg",
+      "entity.terramod.patrick": "Patrick"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModEntityRenderers.java",
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModEntities.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
