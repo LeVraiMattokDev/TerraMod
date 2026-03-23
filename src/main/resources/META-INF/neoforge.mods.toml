@@ -6,9 +6,10 @@ license="Not specified"
 modId="terramod"
 version="1.0.0"
 displayName="TerraMod"
-displayURL="https://mcreator.net"
-credits="Created using mod maker MCreator - https://mcreator.net/about"
-authors="MCreator"
+displayURL="https://pinstudio.ch"
+credits="Made with love by the PinStudio's Team !"
+authors="PinStudio's Team"
+description="The Terra Mod, made with love by PinStudio's Team !"
 
 # Start of user code block mod configuration
 # End of user code block mod configuration

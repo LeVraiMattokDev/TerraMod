@@ -11,8 +11,7 @@ import net.minecraft.world.item.Item;
 
 import java.util.function.Function;
 
-import ch.pinstudio.terramod.item.TestcdItem;
-import ch.pinstudio.terramod.item.SuperitemItem;
+import ch.pinstudio.terramod.item.*;
 import ch.pinstudio.terramod.TerramodMod;
 
 public class TerramodModItems {
@@ -21,11 +20,33 @@ public class TerramodModItems {
 	public static final DeferredItem<Item> SUPERITEM;
 	public static final DeferredItem<Item> PATRICK_SPAWN_EGG;
 	public static final DeferredItem<Item> CANARD_SPAWN_EGG;
+	public static final DeferredItem<Item> TERRA_ARMOR_HELMET;
+	public static final DeferredItem<Item> TERRA_ARMOR_CHESTPLATE;
+	public static final DeferredItem<Item> TERRA_ARMOR_LEGGINGS;
+	public static final DeferredItem<Item> TERRA_ARMOR_BOOTS;
+	public static final DeferredItem<Item> TERRA_PICKAXE;
+	public static final DeferredItem<Item> TERRA_SWORD;
+	public static final DeferredItem<Item> TERRA_AXE;
+	public static final DeferredItem<Item> TERRA_SHOVEL;
+	public static final DeferredItem<Item> TERRA_HOE;
+	public static final DeferredItem<Item> TERRA_GEMME;
+	public static final DeferredItem<Item> TERRA_GEMME_RAFINEE;
 	static {
 		TESTPICK = register("testpick", TestcdItem::new);
 		SUPERITEM = register("superitem", SuperitemItem::new);
 		PATRICK_SPAWN_EGG = register("patrick_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.PATRICK.get(), properties));
 		CANARD_SPAWN_EGG = register("canard_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.CANARD.get(), properties));
+		TERRA_ARMOR_HELMET = register("terra_armor_helmet", TerraArmorItem.Helmet::new);
+		TERRA_ARMOR_CHESTPLATE = register("terra_armor_chestplate", TerraArmorItem.Chestplate::new);
+		TERRA_ARMOR_LEGGINGS = register("terra_armor_leggings", TerraArmorItem.Leggings::new);
+		TERRA_ARMOR_BOOTS = register("terra_armor_boots", TerraArmorItem.Boots::new);
+		TERRA_PICKAXE = register("terra_pickaxe", TerraPickaxeItem::new);
+		TERRA_SWORD = register("terra_sword", TerraSwordItem::new);
+		TERRA_AXE = register("terra_axe", TerraAxeItem::new);
+		TERRA_SHOVEL = register("terra_shovel", TerraShovelItem::new);
+		TERRA_HOE = register("terra_hoe", TerraHoeItem::new);
+		TERRA_GEMME = register("terra_gemme", TerraGemmeItem::new);
+		TERRA_GEMME_RAFINEE = register("terra_gemme_rafinee", TerraGemmeRafineeItem::new);
 	}
 
 	// Start of user code block custom items

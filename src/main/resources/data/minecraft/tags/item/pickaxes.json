@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "terramod:testpick"
+    "terramod:testpick",
+    "terramod:terra_pickaxe"
   ]
 }

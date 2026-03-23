@@ -4,5 +4,17 @@
   "item.terramod.patrick_spawn_egg": "Patrick Spawn Egg",
   "entity.terramod.patrick": "Patrick",
   "entity.terramod.canard": "Canard",
-  "item.terramod.canard_spawn_egg": "Canard Spawn Egg"
+  "item.terramod.canard_spawn_egg": "Canard Spawn Egg",
+  "item_group.terramod.terra_mod": "Terra Mod",
+  "item.terramod.terra_armor_leggings": "Terra Armor Leggings",
+  "item.terramod.terra_armor_boots": "Terra Armor Boots",
+  "item.terramod.terra_armor_chestplate": "Terra Armor Chestplate",
+  "item.terramod.terra_armor_helmet": "Terra Armor Helmet",
+  "item.terramod.terra_pickaxe": "Terra Pickaxe",
+  "item.terramod.terra_sword": "Terra Sword",
+  "item.terramod.terra_axe": "Terra Axe",
+  "item.terramod.terra_shovel": "Terra Shovel",
+  "item.terramod.terra_hoe": "Terra Hoe",
+  "item.terramod.terra_gemme": "Terra Gemme",
+  "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinee"
 }

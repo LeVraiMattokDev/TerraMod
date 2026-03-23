@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "ab",
+    " b"
+  ],
+  "key": {
+    "a": "terramod:terra_gemme_rafinee",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "terramod:terra_axe",
+    "count": 1
+  }
+}
