@@ -4,7 +4,7 @@
   "definition": {
     "mobName": "Patrick",
     "mobLabel": "",
-    "mobModelName": "Biped",
+    "mobModelName": "Modeltest",
     "mobModelTexture": "capture_decran_2026-01-14_221814.png",
     "transparentModelCondition": {
       "fixedValue": false

@@ -26,7 +26,7 @@ public class TerramodModEntities {
 	public static final DeferredHolder<EntityType<?>, EntityType<PatrickEntity>> PATRICK = register("patrick",
 			EntityType.Builder.<PatrickEntity>of(PatrickEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
-					.ridingOffset(-0.6f).sized(0.6f, 1.8f));
+					.sized(0.6f, 1.8f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
