@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "terramod:terra_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "terramod:terra_armor"
+      }
+    ]
+  }
+}

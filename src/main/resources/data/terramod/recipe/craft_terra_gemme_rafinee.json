@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:diamond",
+    "b": "minecraft:netherite_ingot",
+    "c": "terramod:deleted_mod_element"
+  },
+  "result": {
+    "id": "terramod:deleted_mod_element",
+    "count": 2
+  }
+}

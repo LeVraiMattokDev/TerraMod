@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    " b",
+    " b"
+  ],
+  "key": {
+    "a": "terramod:deleted_mod_element",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "terramod:deleted_mod_element",
+    "count": 1
+  }
+}

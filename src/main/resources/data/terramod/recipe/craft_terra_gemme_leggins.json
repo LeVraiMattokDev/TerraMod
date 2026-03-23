@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "terramod:deleted_mod_element"
+  },
+  "result": {
+    "id": "terramod:terra_armor_leggings",
+    "count": 1
+  }
+}

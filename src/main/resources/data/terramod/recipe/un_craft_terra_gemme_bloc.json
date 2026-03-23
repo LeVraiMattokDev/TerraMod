@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "terramod:deleted_mod_element"
+  ],
+  "result": {
+    "id": "terramod:deleted_mod_element",
+    "count": 9
+  }
+}

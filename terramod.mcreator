@@ -43,13 +43,391 @@
           "src/main/resources/assets/terramod/models/item/patrick_spawn_egg.json"
         ]
       }
+    },
+    {
+      "name": "CraftTerraGemmeRafinee",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_rafinee",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_rafinee.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/item/TerraShovelItem.java",
+          "src/main/resources/assets/terramod/models/item/terra_shovel.json",
+          "src/main/resources/assets/terramod/items/terra_shovel.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "TerraMod",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_mod",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "CraftTerraGemmeBloc",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/terra_axe.json",
+          "src/main/resources/assets/terramod/items/terra_axe.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraAxeItem.java"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeSword",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_sword.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeChestplate",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_chestplate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_chestplate.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "UnCraftTerraGemmeBloc",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "un_craft_terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/un_craft_terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeHoe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_hoe.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraGemmeOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/blockstates/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/worldgen/configured_feature/terra_gemme_ore.json",
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeOreBlock.java",
+          "src/main/resources/assets/terramod/items/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/worldgen/placed_feature/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/models/item/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/neoforge/biome_modifier/terra_gemme_ore_biome_modifier.json",
+          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/models/block/terra_gemme_ore.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeShovel",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_shovel.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraGemmeBloc",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme_bloc",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeBlocBlock.java",
+          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/items/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/models/block/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/models/item/terra_gemme_bloc.json",
+          "src/main/resources/assets/terramod/blockstates/terra_gemme_bloc.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeBoots",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_boots.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/item/TerraPickaxeItem.java",
+          "src/main/resources/assets/terramod/models/item/terra_pickaxe.json",
+          "src/main/resources/assets/terramod/items/terra_pickaxe.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "TerraGemme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/terra_gemme.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraGemmeItem.java",
+          "src/main/resources/assets/terramod/items/terra_gemme.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "TerraSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/terra_sword.json",
+          "src/main/resources/assets/terramod/items/terra_sword.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraSwordItem.java"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "TerraHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/terra_hoe.json",
+          "src/main/resources/assets/terramod/items/terra_hoe.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraHoeItem.java"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmePick",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_pick",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_pick.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/equipment/terra_armor.json",
+          "src/main/resources/assets/terramod/items/terra_armor_boots.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraArmorItem.java",
+          "src/main/resources/assets/terramod/models/item/terra_armor_boots.json",
+          "src/main/resources/assets/terramod/items/terra_armor_helmet.json",
+          "src/main/resources/assets/terramod/items/terra_armor_chestplate.json",
+          "src/main/resources/assets/terramod/models/item/terra_armor_helmet.json",
+          "src/main/java/ch/pinstudio/terramod/client/renderer/item/TerraArmorArmor.java",
+          "src/main/resources/assets/terramod/models/item/terra_armor_chestplate.json",
+          "src/main/resources/assets/terramod/models/item/terra_armor_leggings.json",
+          "src/main/resources/assets/terramod/items/terra_armor_leggings.json"
+        ]
+      },
+      "path": "~/TerraGemme"
+    },
+    {
+      "name": "Canard",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "canard",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/canard_spawn_egg.json",
+          "src/main/resources/assets/terramod/items/canard_spawn_egg.json",
+          "src/main/java/ch/pinstudio/terramod/entity/CanardEntity.java",
+          "src/main/resources/data/terramod/neoforge/biome_modifier/canard_biome_modifier.json",
+          "src/main/java/ch/pinstudio/terramod/client/renderer/CanardRenderer.java"
+        ]
+      },
+      "path": "~/Test"
+    },
+    {
+      "name": "CraftTerraGemmeLeggins",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_leggins",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_leggins.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeAxe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_axe.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeHelmet",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_helmet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_helmet.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "TerraGemmeRafinee",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "terra_gemme_rafinee",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/models/item/terra_gemme_rafinee.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraGemmeRafineeItem.java",
+          "src/main/resources/assets/terramod/items/terra_gemme_rafinee.json"
+        ]
+      },
+      "path": "~/TerraGemme"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:TerraPickaxe",
       "~CUSTOM:Testcd"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:TerraShovel"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:TerraAxe"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:TerraGemmeOre"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:TerraSword"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:TerraHoe"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:TerraArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:TerraArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:TerraArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:TerraArmor.boots"
     ]
   },
   "tab_element_order": {},
@@ -69,13 +447,34 @@
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
-      "src/main/java/ch/pinstudio/terramod/init/TerramodModModels.java",
       "src/main/resources/pack.mcmeta"
     ]
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "Test",
+        "children": []
+      },
+      {
+        "name": "Nocturite",
+        "children": []
+      },
+      {
+        "name": "Craft",
+        "children": [
+          {
+            "name": "TerraGemme",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "TerraGemme",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "terramod",

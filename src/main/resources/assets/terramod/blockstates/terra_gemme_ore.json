@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "terramod:block/terra_gemme_ore"
+    }
+  }
+}

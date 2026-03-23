@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "terramod:blocks/terra_gemme_bloc",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "terramod:terra_gemme_bloc"
+        }
+      ]
+    }
+  ]
+}

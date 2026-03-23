@@ -18,6 +18,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
 
 import ch.pinstudio.terramod.entity.PatrickEntity;
+import ch.pinstudio.terramod.entity.CanardEntity;
 import ch.pinstudio.terramod.TerramodMod;
 
 @EventBusSubscriber
@@ -25,6 +26,10 @@ public class TerramodModEntities {
 	public static final DeferredRegister<EntityType<?>> REGISTRY = DeferredRegister.create(Registries.ENTITY_TYPE, TerramodMod.MODID);
 	public static final DeferredHolder<EntityType<?>, EntityType<PatrickEntity>> PATRICK = register("patrick",
 			EntityType.Builder.<PatrickEntity>of(PatrickEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<CanardEntity>> CANARD = register("canard",
+			EntityType.Builder.<CanardEntity>of(CanardEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.6f, 1.8f));
 
@@ -37,10 +42,12 @@ public class TerramodModEntities {
 	@SubscribeEvent
 	public static void init(RegisterSpawnPlacementsEvent event) {
 		PatrickEntity.init(event);
+		CanardEntity.init(event);
 	}
 
 	@SubscribeEvent
 	public static void registerAttributes(EntityAttributeCreationEvent event) {
 		event.put(PATRICK.get(), PatrickEntity.createAttributes().build());
+		event.put(CANARD.get(), CanardEntity.createAttributes().build());
 	}
 }

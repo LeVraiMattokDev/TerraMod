@@ -11,14 +11,17 @@ import net.minecraft.world.level.block.Block;
 
 import java.util.function.Function;
 
-import ch.pinstudio.terramod.block.PlantBlock;
+import ch.pinstudio.terramod.block.TerraGemmeOreBlock;
+import ch.pinstudio.terramod.block.TerraGemmeBlocBlock;
 import ch.pinstudio.terramod.TerramodMod;
 
 public class TerramodModBlocks {
 	public static final DeferredRegister.Blocks REGISTRY = DeferredRegister.createBlocks(TerramodMod.MODID);
-	public static final DeferredBlock<Block> PLANT;
+	public static final DeferredBlock<Block> TERRA_GEMME_ORE;
+	public static final DeferredBlock<Block> TERRA_GEMME_BLOC;
 	static {
-		PLANT = register("plant", PlantBlock::new);
+		TERRA_GEMME_ORE = register("terra_gemme_ore", TerraGemmeOreBlock::new);
+		TERRA_GEMME_BLOC = register("terra_gemme_bloc", TerraGemmeBlocBlock::new);
 	}
 
 	// Start of user code block custom blocks

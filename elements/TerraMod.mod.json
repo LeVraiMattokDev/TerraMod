@@ -1,0 +1,11 @@
+{
+  "_fv": 79,
+  "_type": "tab",
+  "definition": {
+    "name": "Terra Mod",
+    "icon": {
+      "value": "CUSTOM:TerraGemme"
+    },
+    "showSearch": false
+  }
+}
