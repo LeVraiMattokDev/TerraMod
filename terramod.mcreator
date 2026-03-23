@@ -1,16 +1,39 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Testcd",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testcd",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/item/TestcdItem.java",
+          "src/main/resources/assets/terramod/items/testcd.json",
+          "src/main/resources/assets/terramod/models/item/testcd.json"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {},
+  "tag_elements": {
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:Testcd"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item.terramod.testcd": "Testcd"
+    }
   },
   "metadata": {
     "files": [
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
       "src/main/resources/pack.mcmeta"
     ]
   },
