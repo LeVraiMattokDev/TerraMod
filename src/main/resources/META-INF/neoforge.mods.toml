@@ -4,9 +4,10 @@ license="Not specified"
 
 [[mods]]
 modId="terramod"
-version="1.0.0"
+version="1.0.1"
 displayName="TerraMod"
 displayURL="https://pinstudio.ch"
+logoFile="logo.png"
 credits="Made with love by the PinStudio's Team !"
 authors="PinStudio's Team"
 description="The Terra Mod, made with love by PinStudio's Team !"

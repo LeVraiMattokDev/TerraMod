@@ -398,7 +398,7 @@
       "item.terramod.terra_shovel": "Terra Shovel",
       "item.terramod.terra_hoe": "Terra Hoe",
       "item.terramod.terra_gemme": "Terra Gemme",
-      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinee",
+      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinée",
       "item.terramod.terra_gemme_ore": "Terra Gemme Ore",
       "item.terramod.terra_gemme_bloc": "Terra Gemme Bloc"
     }
@@ -441,12 +441,13 @@
   "workspaceSettings": {
     "modid": "terramod",
     "modName": "TerraMod",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "The Terra Mod, made with love by PinStudio\u0027s Team !",
     "author": "PinStudio\u0027s Team",
     "websiteURL": "https://pinstudio.ch",
     "license": "Not specified",
     "serverSideOnly": false,
+    "modPicture": "logoterra",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],

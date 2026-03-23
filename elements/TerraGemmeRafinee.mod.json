@@ -9,9 +9,13 @@
     "customProperties": {},
     "states": [],
     "animations": [],
-    "name": "Terra Gemme Rafinee",
-    "rarity": "COMMON",
-    "creativeTabs": [],
+    "name": "Terra Gemme Rafinée",
+    "rarity": "RARE",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:TerraMod"
+      }
+    ],
     "stackSize": 64,
     "enchantability": 0,
     "useDuration": 0,

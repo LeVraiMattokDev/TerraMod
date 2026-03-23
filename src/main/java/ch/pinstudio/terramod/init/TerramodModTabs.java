@@ -26,17 +26,21 @@ public class TerramodModTabs {
 				tabData.accept(TerramodModItems.TERRA_ARMOR_CHESTPLATE.get());
 				tabData.accept(TerramodModItems.TERRA_ARMOR_LEGGINGS.get());
 				tabData.accept(TerramodModItems.TERRA_ARMOR_BOOTS.get());
+				tabData.accept(TerramodModItems.TERRA_PICKAXE.get());
+				tabData.accept(TerramodModItems.TERRA_SWORD.get());
+				tabData.accept(TerramodModItems.TERRA_AXE.get());
+				tabData.accept(TerramodModItems.TERRA_SHOVEL.get());
+				tabData.accept(TerramodModItems.TERRA_HOE.get());
+				tabData.accept(TerramodModItems.TERRA_GEMME.get());
+				tabData.accept(TerramodModItems.TERRA_GEMME_RAFINEE.get());
+				tabData.accept(TerramodModBlocks.TERRA_GEMME_ORE.get().asItem());
+				tabData.accept(TerramodModBlocks.TERRA_GEMME_BLOC.get().asItem());
 			}).build());
 
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(TerramodModItems.TESTPICK.get());
-			tabData.accept(TerramodModItems.TERRA_PICKAXE.get());
-			tabData.accept(TerramodModItems.TERRA_SWORD.get());
-			tabData.accept(TerramodModItems.TERRA_AXE.get());
-			tabData.accept(TerramodModItems.TERRA_SHOVEL.get());
-			tabData.accept(TerramodModItems.TERRA_HOE.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
 			tabData.accept(TerramodModItems.PATRICK_SPAWN_EGG.get());
 			tabData.accept(TerramodModItems.CANARD_SPAWN_EGG.get());
