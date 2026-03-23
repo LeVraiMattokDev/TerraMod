@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "terramod:terra_gemme_rafinee"
+  },
+  "result": {
+    "id": "terramod:terra_armor_chestplate",
+    "count": 1
+  }
+}

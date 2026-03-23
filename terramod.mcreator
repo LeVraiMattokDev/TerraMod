@@ -344,6 +344,58 @@
         ]
       },
       "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeHelmet",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_helmet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_helmet.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeChestplate",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_chestplate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_chestplate.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeLeggins",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_leggins",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_leggins.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
+    },
+    {
+      "name": "CraftTerraGemmeBoots",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_terra_gemme_boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_terra_gemme_boots.json"
+        ]
+      },
+      "path": "~/Craft/TerraGemme"
     }
   ],
   "variable_elements": [],
@@ -434,6 +486,10 @@
       },
       {
         "name": "Test",
+        "children": []
+      },
+      {
+        "name": "Nocturite",
         "children": []
       }
     ]
