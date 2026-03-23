@@ -1,36 +1,33 @@
 package ch.pinstudio.terramod.client.renderer;
 
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
-import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
-import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
+import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.client.model.geom.ModelLayers;
-import net.minecraft.client.model.HumanoidModel;
 
 import ch.pinstudio.terramod.entity.PatrickEntity;
+import ch.pinstudio.terramod.client.model.Modeltest;
 
-public class PatrickRenderer extends HumanoidMobRenderer<PatrickEntity, HumanoidRenderState, HumanoidModel<HumanoidRenderState>> {
+public class PatrickRenderer extends MobRenderer<PatrickEntity, LivingEntityRenderState, Modeltest> {
 	private PatrickEntity entity = null;
 
 	public PatrickRenderer(EntityRendererProvider.Context context) {
-		super(context, new HumanoidModel<HumanoidRenderState>(context.bakeLayer(ModelLayers.PLAYER)), 0.5f);
-		this.addLayer(new HumanoidArmorLayer(this, new HumanoidModel(context.bakeLayer(ModelLayers.PLAYER_INNER_ARMOR)), new HumanoidModel(context.bakeLayer(ModelLayers.PLAYER_OUTER_ARMOR)), context.getEquipmentRenderer()));
+		super(context, new Modeltest(context.bakeLayer(Modeltest.LAYER_LOCATION)), 0.5f);
 	}
 
 	@Override
-	public HumanoidRenderState createRenderState() {
-		return new HumanoidRenderState();
+	public LivingEntityRenderState createRenderState() {
+		return new LivingEntityRenderState();
 	}
 
 	@Override
-	public void extractRenderState(PatrickEntity entity, HumanoidRenderState state, float partialTicks) {
+	public void extractRenderState(PatrickEntity entity, LivingEntityRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
 		this.entity = entity;
 	}
 
 	@Override
-	public ResourceLocation getTextureLocation(HumanoidRenderState state) {
+	public ResourceLocation getTextureLocation(LivingEntityRenderState state) {
 		return ResourceLocation.parse("terramod:textures/entities/capture_decran_2026-01-14_221814.png");
 	}
 }
