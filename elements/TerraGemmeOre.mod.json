@@ -56,7 +56,7 @@
         "value": "CUSTOM:TerraMod"
       }
     ],
-    "destroyTool": "Not specified",
+    "destroyTool": "pickaxe",
     "customDrop": {
       "value": "CUSTOM:TerraGemme"
     },
@@ -64,7 +64,7 @@
     "xpAmountMin": 10,
     "xpAmountMax": 100,
     "useLootTableForDrops": false,
-    "requiresCorrectTool": false,
+    "requiresCorrectTool": true,
     "enchantPowerBonus": 0.0,
     "plantsGrowOn": false,
     "canRedstoneConnect": false,
@@ -97,7 +97,7 @@
     "isNotColidable": false,
     "isCustomSoundType": false,
     "soundOnStep": {
-      "value": "GROUND"
+      "value": "ANCIENT_DEBRIS"
     },
     "breakSound": {
       "value": ""

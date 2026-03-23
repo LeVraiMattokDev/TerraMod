@@ -13,7 +13,7 @@ import net.minecraft.core.BlockPos;
 
 public class TerraGemmeOreBlock extends Block {
 	public TerraGemmeOreBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GRAVEL).strength(1f, 10f));
+		super(properties.sound(SoundType.ANCIENT_DEBRIS).strength(1f, 10f).requiresCorrectToolForDrops());
 	}
 
 	@Override

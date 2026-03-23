@@ -428,6 +428,9 @@
     ],
     "ITEMS:minecraft:hoes": [
       "~CUSTOM:TerraHoe"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:TerraGemmeOre"
     ]
   },
   "tab_element_order": {},

@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.Block;
 
 public class TerraGemmeBlocBlock extends Block {
 	public TerraGemmeBlocBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GRAVEL).strength(1f, 10f));
+		super(properties.sound(SoundType.NETHERITE_BLOCK).strength(1f, 10f));
 	}
 
 	@Override
