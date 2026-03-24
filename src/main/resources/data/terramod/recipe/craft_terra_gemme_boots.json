@@ -6,7 +6,9 @@
     "a a"
   ],
   "key": {
-    "a": "terramod:terra_gemme_rafinee"
+    "a": {
+      "item": "terramod:terra_gemme_rafinee"
+    }
   },
   "result": {
     "id": "terramod:terra_armor_boots",

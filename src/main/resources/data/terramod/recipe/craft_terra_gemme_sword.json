@@ -7,8 +7,12 @@
     "b"
   ],
   "key": {
-    "a": "terramod:terra_gemme_rafinee",
-    "b": "minecraft:stick"
+    "a": {
+      "item": "terramod:terra_gemme_rafinee"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    }
   },
   "result": {
     "id": "terramod:terra_sword",

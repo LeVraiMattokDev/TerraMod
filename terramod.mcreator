@@ -9,7 +9,6 @@
       "metadata": {
         "files": [
           "src/main/java/ch/pinstudio/terramod/item/TestcdItem.java",
-          "src/main/resources/assets/terramod/items/testpick.json",
           "src/main/resources/assets/terramod/models/item/testpick.json"
         ]
       },
@@ -24,8 +23,7 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/models/item/superitem.json",
-          "src/main/java/ch/pinstudio/terramod/item/SuperitemItem.java",
-          "src/main/resources/assets/terramod/items/superitem.json"
+          "src/main/java/ch/pinstudio/terramod/item/SuperitemItem.java"
         ]
       },
       "path": "~/Test"
@@ -38,11 +36,10 @@
       "registry_name": "patrick",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/items/patrick_spawn_egg.json",
           "src/main/resources/data/terramod/neoforge/biome_modifier/patrick_biome_modifier.json",
           "src/main/java/ch/pinstudio/terramod/client/renderer/PatrickRenderer.java",
-          "src/main/resources/assets/terramod/models/item/patrick_spawn_egg.json",
-          "src/main/java/ch/pinstudio/terramod/entity/PatrickEntity.java"
+          "src/main/java/ch/pinstudio/terramod/entity/PatrickEntity.java",
+          "src/main/resources/assets/terramod/models/item/patrick_spawn_egg.json"
         ]
       },
       "path": "~/Test"
@@ -68,7 +65,6 @@
       "registry_name": "terra_shovel",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/items/terra_shovel.json",
           "src/main/resources/assets/terramod/models/item/terra_shovel.json",
           "src/main/java/ch/pinstudio/terramod/item/TerraShovelItem.java"
         ]
@@ -107,8 +103,7 @@
       "metadata": {
         "files": [
           "src/main/java/ch/pinstudio/terramod/item/TerraAxeItem.java",
-          "src/main/resources/assets/terramod/models/item/terra_axe.json",
-          "src/main/resources/assets/terramod/items/terra_axe.json"
+          "src/main/resources/assets/terramod/models/item/terra_axe.json"
         ]
       },
       "path": "~/TerraGemme"
@@ -173,15 +168,14 @@
       "registry_name": "terra_gemme_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/terramod/worldgen/placed_feature/terra_gemme_ore.json",
-          "src/main/resources/assets/terramod/items/terra_gemme_ore.json",
           "src/main/resources/data/terramod/worldgen/configured_feature/terra_gemme_ore.json",
-          "src/main/resources/assets/terramod/models/item/terra_gemme_ore.json",
-          "src/main/resources/assets/terramod/blockstates/terra_gemme_ore.json",
+          "src/main/resources/data/terramod/worldgen/placed_feature/terra_gemme_ore.json",
           "src/main/resources/assets/terramod/models/block/terra_gemme_ore.json",
+          "src/main/resources/assets/terramod/blockstates/terra_gemme_ore.json",
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeOreBlock.java",
           "src/main/resources/data/terramod/neoforge/biome_modifier/terra_gemme_ore_biome_modifier.json",
           "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_ore.json",
-          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeOreBlock.java"
+          "src/main/resources/assets/terramod/models/item/terra_gemme_ore.json"
         ]
       },
       "path": "~/TerraGemme"
@@ -209,7 +203,6 @@
         "files": [
           "src/main/resources/assets/terramod/blockstates/terra_gemme_bloc.json",
           "src/main/resources/assets/terramod/models/block/terra_gemme_bloc.json",
-          "src/main/resources/assets/terramod/items/terra_gemme_bloc.json",
           "src/main/resources/assets/terramod/models/item/terra_gemme_bloc.json",
           "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_bloc.json",
           "src/main/java/ch/pinstudio/terramod/block/TerraGemmeBlocBlock.java"
@@ -238,9 +231,8 @@
       "registry_name": "terra_pickaxe",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/items/terra_pickaxe.json",
-          "src/main/java/ch/pinstudio/terramod/item/TerraPickaxeItem.java",
-          "src/main/resources/assets/terramod/models/item/terra_pickaxe.json"
+          "src/main/resources/assets/terramod/models/item/terra_pickaxe.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraPickaxeItem.java"
         ]
       },
       "path": "~/TerraGemme"
@@ -254,7 +246,6 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/models/item/terra_gemme.json",
-          "src/main/resources/assets/terramod/items/terra_gemme.json",
           "src/main/java/ch/pinstudio/terramod/item/TerraGemmeItem.java"
         ]
       },
@@ -269,7 +260,6 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/models/item/terra_sword.json",
-          "src/main/resources/assets/terramod/items/terra_sword.json",
           "src/main/java/ch/pinstudio/terramod/item/TerraSwordItem.java"
         ]
       },
@@ -284,7 +274,6 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/models/item/terra_hoe.json",
-          "src/main/resources/assets/terramod/items/terra_hoe.json",
           "src/main/java/ch/pinstudio/terramod/item/TerraHoeItem.java"
         ]
       },
@@ -311,17 +300,11 @@
       "registry_name": "terra_armor",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/items/terra_armor_chestplate.json",
-          "src/main/resources/assets/terramod/models/item/terra_armor_helmet.json",
-          "src/main/java/ch/pinstudio/terramod/item/TerraArmorItem.java",
-          "src/main/resources/assets/terramod/items/terra_armor_helmet.json",
-          "src/main/resources/assets/terramod/items/terra_armor_boots.json",
-          "src/main/java/ch/pinstudio/terramod/client/renderer/item/TerraArmorArmor.java",
-          "src/main/resources/assets/terramod/items/terra_armor_leggings.json",
           "src/main/resources/assets/terramod/models/item/terra_armor_leggings.json",
-          "src/main/resources/assets/terramod/models/item/terra_armor_boots.json",
+          "src/main/java/ch/pinstudio/terramod/item/TerraArmorItem.java",
           "src/main/resources/assets/terramod/models/item/terra_armor_chestplate.json",
-          "src/main/resources/assets/terramod/equipment/terra_armor.json"
+          "src/main/resources/assets/terramod/models/item/terra_armor_boots.json",
+          "src/main/resources/assets/terramod/models/item/terra_armor_helmet.json"
         ]
       },
       "path": "~/TerraGemme"
@@ -335,10 +318,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/models/item/canard_spawn_egg.json",
-          "src/main/resources/assets/terramod/items/canard_spawn_egg.json",
           "src/main/resources/data/terramod/neoforge/biome_modifier/canard_biome_modifier.json",
-          "src/main/java/ch/pinstudio/terramod/client/renderer/CanardRenderer.java",
-          "src/main/java/ch/pinstudio/terramod/entity/CanardEntity.java"
+          "src/main/java/ch/pinstudio/terramod/entity/CanardEntity.java",
+          "src/main/java/ch/pinstudio/terramod/client/renderer/CanardRenderer.java"
         ]
       },
       "path": "~/Test"
@@ -390,9 +372,8 @@
       "registry_name": "terra_gemme_rafinee",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/models/item/terra_gemme_rafinee.json",
-          "src/main/resources/assets/terramod/items/terra_gemme_rafinee.json",
-          "src/main/java/ch/pinstudio/terramod/item/TerraGemmeRafineeItem.java"
+          "src/main/java/ch/pinstudio/terramod/item/TerraGemmeRafineeItem.java",
+          "src/main/resources/assets/terramod/models/item/terra_gemme_rafinee.json"
         ]
       },
       "path": "~/TerraGemme"
@@ -405,7 +386,6 @@
       "registry_name": "nocturite_ore",
       "metadata": {
         "files": [
-          "src/main/resources/assets/terramod/items/nocturite_ore.json",
           "src/main/resources/data/terramod/neoforge/biome_modifier/nocturite_ore_biome_modifier.json",
           "src/main/resources/data/terramod/worldgen/placed_feature/nocturite_ore.json",
           "src/main/resources/data/terramod/worldgen/configured_feature/nocturite_ore.json",
@@ -427,8 +407,7 @@
       "metadata": {
         "files": [
           "src/main/java/ch/pinstudio/terramod/item/NocturiteItem.java",
-          "src/main/resources/assets/terramod/models/item/nocturite.json",
-          "src/main/resources/assets/terramod/items/nocturite.json"
+          "src/main/resources/assets/terramod/models/item/nocturite.json"
         ]
       },
       "path": "~/Nocturite"
@@ -444,7 +423,6 @@
           "src/main/java/ch/pinstudio/terramod/block/NocturiteBlockBlock.java",
           "src/main/resources/data/terramod/loot_table/blocks/nocturite_block.json",
           "src/main/resources/assets/terramod/models/block/nocturite_block.json",
-          "src/main/resources/assets/terramod/items/nocturite_block.json",
           "src/main/resources/assets/terramod/blockstates/nocturite_block.json",
           "src/main/resources/assets/terramod/models/item/nocturite_block.json"
         ]
@@ -460,8 +438,7 @@
       "metadata": {
         "files": [
           "src/main/java/ch/pinstudio/terramod/item/NocturiteSwordItem.java",
-          "src/main/resources/assets/terramod/models/item/nocturite_sword.json",
-          "src/main/resources/assets/terramod/items/nocturite_sword.json"
+          "src/main/resources/assets/terramod/models/item/nocturite_sword.json"
         ]
       },
       "path": "~/Nocturite"
@@ -569,7 +546,11 @@
       "item.terramod.nocturite_ore": "Nocturite Ore",
       "item.terramod.nocturite": "Nocturite",
       "item.terramod.nocturite_block": "Nocturite Block",
-      "item.terramod.nocturite_sword": "Nocturite Sword"
+      "item.terramod.nocturite_sword": "Nocturite Sword",
+      "block.terramod.terra_gemme_ore": "Terra Gemme Ore",
+      "block.terramod.terra_gemme_bloc": "Terra Gemme Block",
+      "block.terramod.nocturite_ore": "Nocturite Ore",
+      "block.terramod.nocturite_block": "Nocturite Block"
     }
   },
   "metadata": {
@@ -627,7 +608,8 @@
     "dependencies": [],
     "dependants": [],
     "mcreatorDependencies": [],
-    "currentGenerator": "neoforge-1.21.8",
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "ch.pinstudio.terramod"
   },
   "mcreatorVersion": 202500345720

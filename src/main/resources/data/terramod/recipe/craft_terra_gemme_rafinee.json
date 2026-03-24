@@ -7,9 +7,15 @@
     "aba"
   ],
   "key": {
-    "a": "minecraft:diamond",
-    "b": "minecraft:netherite_ingot",
-    "c": "terramod:terra_gemme"
+    "a": {
+      "item": "minecraft:diamond"
+    },
+    "b": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "c": {
+      "item": "terramod:terra_gemme"
+    }
   },
   "result": {
     "id": "terramod:terra_gemme_rafinee",

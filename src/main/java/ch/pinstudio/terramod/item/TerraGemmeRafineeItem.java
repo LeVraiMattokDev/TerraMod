@@ -4,7 +4,7 @@ import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.Item;
 
 public class TerraGemmeRafineeItem extends Item {
-	public TerraGemmeRafineeItem(Item.Properties properties) {
-		super(properties.rarity(Rarity.RARE));
+	public TerraGemmeRafineeItem() {
+		super(new Item.Properties().rarity(Rarity.RARE));
 	}
 }

@@ -7,8 +7,12 @@
     "b"
   ],
   "key": {
-    "a": "terramod:nocturite",
-    "b": "minecraft:stick"
+    "a": {
+      "item": "terramod:nocturite"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    }
   },
   "result": {
     "id": "terramod:nocturite_sword",

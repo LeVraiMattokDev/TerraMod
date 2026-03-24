@@ -22,5 +22,9 @@
   "item.terramod.nocturite_ore": "Nocturite Ore",
   "item.terramod.nocturite": "Nocturite",
   "item.terramod.nocturite_block": "Nocturite Block",
-  "item.terramod.nocturite_sword": "Nocturite Sword"
+  "item.terramod.nocturite_sword": "Nocturite Sword",
+  "block.terramod.terra_gemme_ore": "Terra Gemme Ore",
+  "block.terramod.terra_gemme_bloc": "Terra Gemme Block",
+  "block.terramod.nocturite_ore": "Nocturite Ore",
+  "block.terramod.nocturite_block": "Nocturite Block"
 }

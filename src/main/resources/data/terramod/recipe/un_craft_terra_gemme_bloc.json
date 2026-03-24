@@ -2,7 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    "terramod:terra_gemme_bloc"
+    {
+      "item": "terramod:terra_gemme_bloc"
+    }
   ],
   "result": {
     "id": "terramod:terra_gemme_rafinee",

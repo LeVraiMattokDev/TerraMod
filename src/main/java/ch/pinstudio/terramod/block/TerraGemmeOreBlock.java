@@ -6,18 +6,19 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.util.Mth;
 import net.minecraft.core.BlockPos;
 
 public class TerraGemmeOreBlock extends Block {
-	public TerraGemmeOreBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.ANCIENT_DEBRIS).strength(1f, 10f).requiresCorrectToolForDrops());
+	public TerraGemmeOreBlock() {
+		super(BlockBehaviour.Properties.of().sound(SoundType.ANCIENT_DEBRIS).strength(1f, 10f).requiresCorrectToolForDrops());
 	}
 
 	@Override
-	public int getLightBlock(BlockState state) {
+	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
 		return 15;
 	}
 

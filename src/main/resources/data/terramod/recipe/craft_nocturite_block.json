@@ -7,7 +7,9 @@
     "aaa"
   ],
   "key": {
-    "a": "terramod:nocturite"
+    "a": {
+      "item": "terramod:nocturite"
+    }
   },
   "result": {
     "id": "terramod:nocturite_block",
