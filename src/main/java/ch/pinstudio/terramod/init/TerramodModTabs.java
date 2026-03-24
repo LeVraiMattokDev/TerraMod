@@ -36,6 +36,8 @@ public class TerramodModTabs {
 				tabData.accept(TerramodModItems.TERRA_ARMOR_BOOTS.get());
 				tabData.accept(TerramodModItems.TERRA_GEMME_RAFINEE.get());
 				tabData.accept(TerramodModBlocks.NOCTURITE_ORE.get().asItem());
+				tabData.accept(TerramodModItems.NOCTURITE.get());
+				tabData.accept(TerramodModBlocks.NOCTURITE_BLOCK.get().asItem());
 				tabData.accept(TerramodModItems.NOCTURITE_SWORD.get());
 			}).build());
 
