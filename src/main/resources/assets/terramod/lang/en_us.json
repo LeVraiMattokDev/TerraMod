@@ -32,5 +32,6 @@
   "item.terramod.commun_key": "Commun Key",
   "item.terramod.rare_key": "Rare Key",
   "item.terramod.epic_key": "Epic Key",
-  "item.terramod.premium_key": "Premium Key"
+  "item.terramod.premium_key": "Premium Key",
+  "block.terramod.crate_test": "Crate Test"
 }

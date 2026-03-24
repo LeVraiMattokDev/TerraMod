@@ -44,6 +44,7 @@ public class TerramodModItems {
 	public static final DeferredItem<Item> RARE_KEY;
 	public static final DeferredItem<Item> EPIC_KEY;
 	public static final DeferredItem<Item> PREMIUM_KEY;
+	public static final DeferredItem<Item> CRATE_TEST;
 	static {
 		TESTPICK = REGISTRY.register("testpick", TestcdItem::new);
 		SUPERITEM = REGISTRY.register("superitem", SuperitemItem::new);
@@ -71,6 +72,7 @@ public class TerramodModItems {
 		RARE_KEY = REGISTRY.register("rare_key", RareKeyItem::new);
 		EPIC_KEY = REGISTRY.register("epic_key", EpicKeyItem::new);
 		PREMIUM_KEY = REGISTRY.register("premium_key", PremiumKeyItem::new);
+		CRATE_TEST = block(TerramodModBlocks.CRATE_TEST);
 	}
 
 	// Start of user code block custom items

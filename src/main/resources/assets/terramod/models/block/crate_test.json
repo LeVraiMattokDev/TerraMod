@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "minecraft:block/ancient_debris_top",
+    "particle": "minecraft:block/ancient_debris_top"
+  },
+  "render_type": "solid"
+}

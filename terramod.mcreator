@@ -553,6 +553,23 @@
         ]
       },
       "path": "~/keys"
+    },
+    {
+      "name": "CrateTest",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crate_test",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/loot_table/blocks/crate_test.json",
+          "src/main/java/ch/pinstudio/terramod/block/CrateTestBlock.java",
+          "src/main/resources/assets/terramod/models/block/crate_test.json",
+          "src/main/resources/assets/terramod/blockstates/crate_test.json",
+          "src/main/resources/assets/terramod/models/item/crate_test.json"
+        ]
+      },
+      "path": "~/Test"
     }
   ],
   "variable_elements": [],
@@ -628,7 +645,8 @@
       "item.terramod.commun_key": "Commun Key",
       "item.terramod.rare_key": "Rare Key",
       "item.terramod.epic_key": "Epic Key",
-      "item.terramod.premium_key": "Premium Key"
+      "item.terramod.premium_key": "Premium Key",
+      "block.terramod.crate_test": "Crate Test"
     }
   },
   "metadata": {

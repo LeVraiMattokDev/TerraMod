@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "terramod:blocks/crate_test",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "terramod:crate_test"
+        }
+      ]
+    }
+  ]
+}
