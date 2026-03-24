@@ -7,10 +7,10 @@
     "aaa"
   ],
   "key": {
-    "a": "terramod:deleted_mod_element"
+    "a": "terramod:terra_gemme_rafinee"
   },
   "result": {
-    "id": "terramod:deleted_mod_element",
+    "id": "terramod:terra_gemme_bloc",
     "count": 1
   }
 }

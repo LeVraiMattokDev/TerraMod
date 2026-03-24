@@ -9,10 +9,10 @@
   "key": {
     "a": "minecraft:diamond",
     "b": "minecraft:netherite_ingot",
-    "c": "terramod:deleted_mod_element"
+    "c": "terramod:terra_gemme"
   },
   "result": {
-    "id": "terramod:deleted_mod_element",
+    "id": "terramod:terra_gemme_rafinee",
     "count": 2
   }
 }

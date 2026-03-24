@@ -2,10 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    "terramod:deleted_mod_element"
+    "terramod:terra_gemme_bloc"
   ],
   "result": {
-    "id": "terramod:deleted_mod_element",
+    "id": "terramod:terra_gemme_rafinee",
     "count": 9
   }
 }
