@@ -26,5 +26,7 @@
   "block.terramod.terra_gemme_ore": "Terra Gemme Ore",
   "block.terramod.terra_gemme_bloc": "Terra Gemme Block",
   "block.terramod.nocturite_ore": "Nocturite Ore",
-  "block.terramod.nocturite_block": "Nocturite Block"
+  "block.terramod.nocturite_block": "Nocturite Block",
+  "entity.terramod.terrawolftest": "Terrawolftest",
+  "item.terramod.terrawolftest_spawn_egg": "Terrawolftest Spawn Egg"
 }

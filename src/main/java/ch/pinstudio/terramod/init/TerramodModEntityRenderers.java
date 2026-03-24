@@ -8,6 +8,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.api.distmarker.Dist;
 
+import ch.pinstudio.terramod.client.renderer.TerrawolftestRenderer;
 import ch.pinstudio.terramod.client.renderer.PatrickRenderer;
 import ch.pinstudio.terramod.client.renderer.CanardRenderer;
 
@@ -17,5 +18,6 @@ public class TerramodModEntityRenderers {
 	public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
 		event.registerEntityRenderer(TerramodModEntities.PATRICK.get(), PatrickRenderer::new);
 		event.registerEntityRenderer(TerramodModEntities.CANARD.get(), CanardRenderer::new);
+		event.registerEntityRenderer(TerramodModEntities.TERRAWOLFTEST.get(), TerrawolftestRenderer::new);
 	}
 }

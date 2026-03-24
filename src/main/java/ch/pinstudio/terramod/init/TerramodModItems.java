@@ -39,6 +39,7 @@ public class TerramodModItems {
 	public static final DeferredItem<Item> NOCTURITE;
 	public static final DeferredItem<Item> NOCTURITE_BLOCK;
 	public static final DeferredItem<Item> NOCTURITE_SWORD;
+	public static final DeferredItem<Item> TERRAWOLFTEST_SPAWN_EGG;
 	static {
 		TESTPICK = REGISTRY.register("testpick", TestcdItem::new);
 		SUPERITEM = REGISTRY.register("superitem", SuperitemItem::new);
@@ -61,6 +62,7 @@ public class TerramodModItems {
 		NOCTURITE = REGISTRY.register("nocturite", NocturiteItem::new);
 		NOCTURITE_BLOCK = block(TerramodModBlocks.NOCTURITE_BLOCK);
 		NOCTURITE_SWORD = REGISTRY.register("nocturite_sword", NocturiteSwordItem::new);
+		TERRAWOLFTEST_SPAWN_EGG = REGISTRY.register("terrawolftest_spawn_egg", () -> new DeferredSpawnEggItem(TerramodModEntities.TERRAWOLFTEST, -13369498, -16764160, new Item.Properties()));
 	}
 
 	// Start of user code block custom items

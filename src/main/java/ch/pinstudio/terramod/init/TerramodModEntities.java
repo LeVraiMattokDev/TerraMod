@@ -15,6 +15,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.core.registries.Registries;
 
+import ch.pinstudio.terramod.entity.TerrawolftestEntity;
 import ch.pinstudio.terramod.entity.PatrickEntity;
 import ch.pinstudio.terramod.entity.CanardEntity;
 import ch.pinstudio.terramod.TerramodMod;
@@ -30,6 +31,10 @@ public class TerramodModEntities {
 			EntityType.Builder.<CanardEntity>of(CanardEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<TerrawolftestEntity>> TERRAWOLFTEST = register("terrawolftest",
+			EntityType.Builder.<TerrawolftestEntity>of(TerrawolftestEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.sized(0.6f, 1.8f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -41,11 +46,13 @@ public class TerramodModEntities {
 	public static void init(RegisterSpawnPlacementsEvent event) {
 		PatrickEntity.init(event);
 		CanardEntity.init(event);
+		TerrawolftestEntity.init(event);
 	}
 
 	@SubscribeEvent
 	public static void registerAttributes(EntityAttributeCreationEvent event) {
 		event.put(PATRICK.get(), PatrickEntity.createAttributes().build());
 		event.put(CANARD.get(), CanardEntity.createAttributes().build());
+		event.put(TERRAWOLFTEST.get(), TerrawolftestEntity.createAttributes().build());
 	}
 }
