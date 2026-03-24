@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "terramod:nocturite_ore",
     "terramod:terra_gemme_ore"
   ]
 }

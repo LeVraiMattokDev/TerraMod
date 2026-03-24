@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "terramod:nocturite",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "terramod:nocturite_sword",
+    "count": 1
+  }
+}

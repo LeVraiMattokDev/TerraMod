@@ -208,11 +208,11 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/terramod/blockstates/terra_gemme_bloc.json",
-          "src/main/resources/assets/terramod/models/item/terra_gemme_bloc.json",
           "src/main/resources/assets/terramod/models/block/terra_gemme_bloc.json",
           "src/main/resources/assets/terramod/items/terra_gemme_bloc.json",
-          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeBlocBlock.java",
-          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_bloc.json"
+          "src/main/resources/assets/terramod/models/item/terra_gemme_bloc.json",
+          "src/main/resources/data/terramod/loot_table/blocks/terra_gemme_bloc.json",
+          "src/main/java/ch/pinstudio/terramod/block/TerraGemmeBlocBlock.java"
         ]
       },
       "path": "~/TerraGemme"
@@ -396,6 +396,114 @@
         ]
       },
       "path": "~/TerraGemme"
+    },
+    {
+      "name": "NocturiteOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nocturite_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/terramod/items/nocturite_ore.json",
+          "src/main/resources/data/terramod/neoforge/biome_modifier/nocturite_ore_biome_modifier.json",
+          "src/main/resources/data/terramod/worldgen/placed_feature/nocturite_ore.json",
+          "src/main/resources/data/terramod/worldgen/configured_feature/nocturite_ore.json",
+          "src/main/resources/assets/terramod/models/block/nocturite_ore.json",
+          "src/main/java/ch/pinstudio/terramod/block/NocturiteOreBlock.java",
+          "src/main/resources/assets/terramod/blockstates/nocturite_ore.json",
+          "src/main/resources/data/terramod/loot_table/blocks/nocturite_ore.json",
+          "src/main/resources/assets/terramod/models/item/nocturite_ore.json"
+        ]
+      },
+      "path": "~/Nocturite"
+    },
+    {
+      "name": "Nocturite",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nocturite",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/item/NocturiteItem.java",
+          "src/main/resources/assets/terramod/models/item/nocturite.json",
+          "src/main/resources/assets/terramod/items/nocturite.json"
+        ]
+      },
+      "path": "~/Nocturite"
+    },
+    {
+      "name": "NocturiteBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nocturite_block",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/block/NocturiteBlockBlock.java",
+          "src/main/resources/data/terramod/loot_table/blocks/nocturite_block.json",
+          "src/main/resources/assets/terramod/models/block/nocturite_block.json",
+          "src/main/resources/assets/terramod/items/nocturite_block.json",
+          "src/main/resources/assets/terramod/blockstates/nocturite_block.json",
+          "src/main/resources/assets/terramod/models/item/nocturite_block.json"
+        ]
+      },
+      "path": "~/Nocturite"
+    },
+    {
+      "name": "NocturiteSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nocturite_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/ch/pinstudio/terramod/item/NocturiteSwordItem.java",
+          "src/main/resources/assets/terramod/models/item/nocturite_sword.json",
+          "src/main/resources/assets/terramod/items/nocturite_sword.json"
+        ]
+      },
+      "path": "~/Nocturite"
+    },
+    {
+      "name": "CraftNocturiteBlock",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_nocturite_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_nocturite_block.json"
+        ]
+      },
+      "path": "~/Craft/Nocturite"
+    },
+    {
+      "name": "UnCraftNocturiteBlock",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "un_craft_nocturite_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/un_craft_nocturite_block.json"
+        ]
+      },
+      "path": "~/Craft/Nocturite"
+    },
+    {
+      "name": "CraftNocturiteSword",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_nocturite_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/terramod/recipe/craft_nocturite_sword.json"
+        ]
+      },
+      "path": "~/Craft/Nocturite"
     }
   ],
   "variable_elements": [],
@@ -412,9 +520,11 @@
       "~CUSTOM:TerraAxe"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:NocturiteOre",
       "~CUSTOM:TerraGemmeOre"
     ],
     "ITEMS:minecraft:swords": [
+      "~CUSTOM:NocturiteSword",
       "~CUSTOM:TerraSword"
     ],
     "ITEMS:minecraft:hoes": [
@@ -444,7 +554,7 @@
       "item_group.terramod.terra_mod": "Terra Mod",
       "item.terramod.terra_axe": "Terra Axe",
       "item.terramod.terra_gemme_ore": "Terra Gemme Ore",
-      "item.terramod.terra_gemme_bloc": "Terra Gemme Bloc",
+      "item.terramod.terra_gemme_bloc": "Terra Gemme Block",
       "item.terramod.terra_pickaxe": "Terra Pickaxe",
       "item.terramod.terra_gemme": "Terra Gemme",
       "item.terramod.terra_sword": "Terra Sword",
@@ -455,7 +565,11 @@
       "item.terramod.terra_armor_helmet": "Terra Armor Helmet",
       "entity.terramod.canard": "Canard",
       "item.terramod.canard_spawn_egg": "Canard Spawn Egg",
-      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinée"
+      "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinée",
+      "item.terramod.nocturite_ore": "Nocturite Ore",
+      "item.terramod.nocturite": "Nocturite",
+      "item.terramod.nocturite_block": "Nocturite Block",
+      "item.terramod.nocturite_sword": "Nocturite Sword"
     }
   },
   "metadata": {
@@ -464,11 +578,11 @@
       "src/main/java/ch/pinstudio/terramod/init/TerramodModItems.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModEntities.java",
       "src/main/java/ch/pinstudio/terramod/init/TerramodModEntityRenderers.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/ch/pinstudio/terramod/TerramodMod.java",
-      "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModModels.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/ch/pinstudio/terramod/init/TerramodModModels.java"
+      "src/main/java/ch/pinstudio/terramod/init/TerramodModTabs.java"
     ]
   },
   "foldersRoot": {
@@ -487,6 +601,10 @@
         "children": [
           {
             "name": "TerraGemme",
+            "children": []
+          },
+          {
+            "name": "Nocturite",
             "children": []
           }
         ]

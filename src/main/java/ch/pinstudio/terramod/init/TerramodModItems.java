@@ -37,6 +37,10 @@ public class TerramodModItems {
 	public static final DeferredItem<Item> TERRA_ARMOR_BOOTS;
 	public static final DeferredItem<Item> CANARD_SPAWN_EGG;
 	public static final DeferredItem<Item> TERRA_GEMME_RAFINEE;
+	public static final DeferredItem<Item> NOCTURITE_ORE;
+	public static final DeferredItem<Item> NOCTURITE;
+	public static final DeferredItem<Item> NOCTURITE_BLOCK;
+	public static final DeferredItem<Item> NOCTURITE_SWORD;
 	static {
 		TESTPICK = register("testpick", TestcdItem::new);
 		SUPERITEM = register("superitem", SuperitemItem::new);
@@ -55,6 +59,10 @@ public class TerramodModItems {
 		TERRA_ARMOR_BOOTS = register("terra_armor_boots", TerraArmorItem.Boots::new);
 		CANARD_SPAWN_EGG = register("canard_spawn_egg", properties -> new SpawnEggItem(TerramodModEntities.CANARD.get(), properties));
 		TERRA_GEMME_RAFINEE = register("terra_gemme_rafinee", TerraGemmeRafineeItem::new);
+		NOCTURITE_ORE = block(TerramodModBlocks.NOCTURITE_ORE);
+		NOCTURITE = register("nocturite", NocturiteItem::new);
+		NOCTURITE_BLOCK = block(TerramodModBlocks.NOCTURITE_BLOCK);
+		NOCTURITE_SWORD = register("nocturite_sword", NocturiteSwordItem::new);
 	}
 
 	// Start of user code block custom items

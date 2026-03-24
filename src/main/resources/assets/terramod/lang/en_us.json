@@ -7,7 +7,7 @@
   "item_group.terramod.terra_mod": "Terra Mod",
   "item.terramod.terra_axe": "Terra Axe",
   "item.terramod.terra_gemme_ore": "Terra Gemme Ore",
-  "item.terramod.terra_gemme_bloc": "Terra Gemme Bloc",
+  "item.terramod.terra_gemme_bloc": "Terra Gemme Block",
   "item.terramod.terra_pickaxe": "Terra Pickaxe",
   "item.terramod.terra_gemme": "Terra Gemme",
   "item.terramod.terra_sword": "Terra Sword",
@@ -18,5 +18,9 @@
   "item.terramod.terra_armor_helmet": "Terra Armor Helmet",
   "entity.terramod.canard": "Canard",
   "item.terramod.canard_spawn_egg": "Canard Spawn Egg",
-  "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinée"
+  "item.terramod.terra_gemme_rafinee": "Terra Gemme Rafinée",
+  "item.terramod.nocturite_ore": "Nocturite Ore",
+  "item.terramod.nocturite": "Nocturite",
+  "item.terramod.nocturite_block": "Nocturite Block",
+  "item.terramod.nocturite_sword": "Nocturite Sword"
 }

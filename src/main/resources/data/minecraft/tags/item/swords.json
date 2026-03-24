@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "terramod:terra_sword"
+    "terramod:terra_sword",
+    "terramod:nocturite_sword"
   ]
 }
