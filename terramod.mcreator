@@ -495,7 +495,8 @@
           "src/main/resources/data/terramod/neoforge/biome_modifier/terrawolftest_biome_modifier.json",
           "src/main/resources/assets/terramod/models/item/terrawolftest_spawn_egg.json"
         ]
-      }
+      },
+      "path": "~/Test"
     }
   ],
   "variable_elements": [],
