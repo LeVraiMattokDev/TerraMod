@@ -43,6 +43,6 @@ public class TerraAxeItem extends AxeItem {
 	};
 
 	public TerraAxeItem() {
-		super(TOOL_TIER, new Item.Properties().attributes(DiggerItem.createAttributes(TOOL_TIER, 10f, -3f)).fireResistant());
+		super(TOOL_TIER, new Item.Properties().attributes(DiggerItem.createAttributes(TOOL_TIER, 15f, -3f)).fireResistant());
 	}
 }

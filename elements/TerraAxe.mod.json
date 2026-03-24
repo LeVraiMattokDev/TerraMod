@@ -21,7 +21,7 @@
     "efficiency": 10.0,
     "attackSpeed": 1.0,
     "enchantability": 17,
-    "damageVsEntity": 11.0,
+    "damageVsEntity": 16.0,
     "usageCount": 3026,
     "glowCondition": {
       "fixedValue": false

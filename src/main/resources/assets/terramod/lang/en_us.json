@@ -28,5 +28,9 @@
   "block.terramod.nocturite_ore": "Nocturite Ore",
   "block.terramod.nocturite_block": "Nocturite Block",
   "entity.terramod.terrawolftest": "Terrawolftest",
-  "item.terramod.terrawolftest_spawn_egg": "Terrawolftest Spawn Egg"
+  "item.terramod.terrawolftest_spawn_egg": "Terrawolftest Spawn Egg",
+  "item.terramod.commun_key": "Commun Key",
+  "item.terramod.rare_key": "Rare Key",
+  "item.terramod.epic_key": "Epic Key",
+  "item.terramod.premium_key": "Premium Key"
 }

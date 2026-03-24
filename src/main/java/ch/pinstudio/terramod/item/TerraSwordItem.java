@@ -42,6 +42,6 @@ public class TerraSwordItem extends SwordItem {
 	};
 
 	public TerraSwordItem() {
-		super(TOOL_TIER, new Item.Properties().attributes(SwordItem.createAttributes(TOOL_TIER, 9f, -2.4f)).fireResistant());
+		super(TOOL_TIER, new Item.Properties().attributes(SwordItem.createAttributes(TOOL_TIER, 14f, -2.4f)).fireResistant());
 	}
 }

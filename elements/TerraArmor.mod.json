@@ -32,7 +32,7 @@
     "bootsSpecialInformation": {
       "fixedValue": []
     },
-    "helmetModelName": "Modelarmortest1",
+    "helmetModelName": "ModelCustomModel",
     "helmetModelPart": "head",
     "helmetModelTexture": "From armor",
     "bodyModelName": "Default",

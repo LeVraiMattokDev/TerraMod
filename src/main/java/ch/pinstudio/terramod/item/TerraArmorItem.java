@@ -31,7 +31,7 @@ import java.util.EnumMap;
 import java.util.Collections;
 
 import ch.pinstudio.terramod.init.TerramodModItems;
-import ch.pinstudio.terramod.client.model.Modelarmortest1;
+import ch.pinstudio.terramod.client.model.ModelCustomModel;
 
 @EventBusSubscriber
 public abstract class TerraArmorItem extends ArmorItem {
@@ -62,7 +62,7 @@ public abstract class TerraArmorItem extends ArmorItem {
 			public HumanoidModel getHumanoidArmorModel(LivingEntity living, ItemStack stack, EquipmentSlot slot, HumanoidModel defaultModel) {
 				if (armorModel == null) {
 					armorModel = new HumanoidModel(new ModelPart(Collections.emptyList(),
-							Map.of("head", new Modelarmortest1(Minecraft.getInstance().getEntityModels().bakeLayer(Modelarmortest1.LAYER_LOCATION)).head, "hat", new ModelPart(Collections.emptyList(), Collections.emptyMap()), "body",
+							Map.of("head", new ModelCustomModel(Minecraft.getInstance().getEntityModels().bakeLayer(ModelCustomModel.LAYER_LOCATION)).head, "hat", new ModelPart(Collections.emptyList(), Collections.emptyMap()), "body",
 									new ModelPart(Collections.emptyList(), Collections.emptyMap()), "right_arm", new ModelPart(Collections.emptyList(), Collections.emptyMap()), "left_arm",
 									new ModelPart(Collections.emptyList(), Collections.emptyMap()), "right_leg", new ModelPart(Collections.emptyList(), Collections.emptyMap()), "left_leg",
 									new ModelPart(Collections.emptyList(), Collections.emptyMap()))));

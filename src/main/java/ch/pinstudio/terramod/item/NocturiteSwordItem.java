@@ -42,6 +42,6 @@ public class NocturiteSwordItem extends SwordItem {
 	};
 
 	public NocturiteSwordItem() {
-		super(TOOL_TIER, new Item.Properties().attributes(SwordItem.createAttributes(TOOL_TIER, 3f, -2.4f)));
+		super(TOOL_TIER, new Item.Properties().attributes(SwordItem.createAttributes(TOOL_TIER, 8f, -2.4f)));
 	}
 }

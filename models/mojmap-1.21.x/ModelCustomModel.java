@@ -2,11 +2,11 @@
 // Exported for Minecraft version 1.17 or later with Mojang mappings
 // Paste this class into your mod and generate all required imports
 
-public class Modelarmortest1<T extends Entity> extends EntityModel<T> {
+public class ModelCustomModel<T extends Entity> extends EntityModel<T> {
 	// This layer location should be baked with EntityRendererProvider.Context in
 	// the entity renderer and passed into this model's constructor
 	public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(
-			new ResourceLocation("modid", "armortest1"), "main");
+			new ResourceLocation("modid", "custommodel"), "main");
 	private final ModelPart head;
 	private final ModelPart cornes;
 	private final ModelPart pointe_corne;
@@ -28,7 +28,7 @@ public class Modelarmortest1<T extends Entity> extends EntityModel<T> {
 	private final ModelPart left_arm;
 	private final ModelPart right_arm;
 
-	public Modelarmortest1(ModelPart root) {
+	public ModelCustomModel(ModelPart root) {
 		this.head = root.getChild("head");
 		this.cornes = this.head.getChild("cornes");
 		this.pointe_corne = this.cornes.getChild("pointe_corne");
@@ -57,7 +57,7 @@ public class Modelarmortest1<T extends Entity> extends EntityModel<T> {
 
 		PartDefinition head = partdefinition.addOrReplaceChild("head",
 				CubeListBuilder.create().texOffs(0, 0)
-						.addBox(-4.0F, -8.0F, -4.0F, 8.0F, 9.0F, 8.0F, new CubeDeformation(0.75F)).texOffs(32, 0)
+						.addBox(-4.0F, -7.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.75F)).texOffs(32, 0)
 						.addBox(-4.0F, -7.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(1.0F)),
 				PartPose.offset(0.0F, 0.0F, 0.0F));
 
